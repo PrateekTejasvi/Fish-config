@@ -13,6 +13,8 @@ set -p PATH /usr/share/lua/5.4
 set -p PATH ~/.config/nvim/after/plugins/
 set -p PATH ~/.local/bin/
 set -p PATH ~/bin/
+set -p PATH ~/node-v22.11.0-linux-x64/
+set -ga fish_user_paths /home/prateektejasvi/.nimble/bin
 zoxide init fish | source
 
 if test -f ~/.fish_profile
@@ -51,8 +53,10 @@ alias nvim="~/.config/nvim/./nvim.appimage"
 alias ..='cd ..'
 alias cd='z'
 alias python='python3'
-# Replace ls with exa
-alias ls='exa -al --color=always --group-directories-first --icons' # preferred listing
-alias la='exa -a --color=always --group-directories-first --icons'  # all files and dirs
-alias ll='exa -l --color=always --group-directories-first --icons'  # long format
+# Replace ls with eza
+alias ls='eza -al --color=always --group-directories-first --icons' # preferred listing
+alias la='eza -a --color=always --group-directories-first --icons'  # all files and dirs
+alias ll='eza -l --color=always --group-directories-first --icons'  # long format
+alias esp='source ~/esp-idf/export.fish'
+
 
